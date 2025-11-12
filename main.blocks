@@ -1,4 +1,4 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="[qZZ}l:C2er,;~iair,c" x="205" y="0"><statement name="HANDLER"><block type="device_show_leds" id="yTdS_DrG*`}ig!2yTJ|p"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="[qZZ}l:C2er,;~iair,c" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="yTdS_DrG*`}ig!2yTJ|p"><field name="LEDS">`
         . . . . . 
         . # . # . 
         . . . . . 
