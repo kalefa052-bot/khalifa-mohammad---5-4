@@ -1,7 +1,1 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="[qZZ}l:C2er,;~iair,c" x="816" y="0"><statement name="HANDLER"><block type="device_show_leds" id="yTdS_DrG*`}ig!2yTJ|p"><field name="LEDS">`
-        . . . . . 
-        . # . # . 
-        . . . . . 
-        # . . . # 
-        . # # # .
-        `</field></block></statement></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_gesture_event" id="}_dm+;~+vRMEJ^]?ZC%O" x="93" y="30"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_number" id="$x8sfGG!OhvhL}BC)J$s"><value name="number"><shadow type="math_number" id="Jp:jSNpI:)Xk9pf1aw#8"><field name="NUM">0</field></shadow><block type="device_random" id="/kG@/s^/Ck0]qyn:r!Bw"><value name="min"><shadow type="math_number" id="4CK)-5`;~ykPM^f!*H%@"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="lY;$[v4d/!Rd7iWZmH#L"><field name="NUM">6</field></shadow></value></block></value><next><block type="music_playable_play" id="SRTdQi[!:Lx%%z93aYX/"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="soundExpression_builtinPlayableSoundEffect" id="#g=)Wi|7B]@K:!vz+7h$"><field name="soundExpression">soundExpression.giggle</field></shadow><block type="soundExpression_builtinPlayableSoundEffect" id="`PAbNN5#HV;:5E~7*4.z"><field name="soundExpression">soundExpression.giggle</field></block></value></block></next></block></statement></block></xml>
